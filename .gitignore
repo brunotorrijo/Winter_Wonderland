@@ -1,0 +1,44 @@
+# Build Output
+build/
+bin/
+out/
+lib/
+x64/
+Debug/
+Release/
+
+# Object Files
+*.obj
+*.o
+*.lib
+*.a
+*.pdb
+*.ilk
+*.exp
+*.exe
+*.dll
+
+# IDE Settings
+.vscode/
+.idea/
+*.sln
+*.vcxproj
+*.vcxproj.user
+*.vcxproj.filters
+
+# Compression and Media
+*.zip
+*.tar
+*.gz
+*.rar
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Other
+*.log
